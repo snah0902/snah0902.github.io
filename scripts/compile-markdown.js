@@ -83,9 +83,10 @@ ${markdownContent}
   fs.writeFileSync(outputPath, wrapped);
 }
 
-compileMarkdown('content/index.md', 'index.html', 'About Me')
-compileMarkdown('content/projects.md', 'projects.html', 'Projects');
-compileMarkdown('content/resume.md', 'resume.html', 'Resume');
-compileMarkdown('content/blog.md', 'blog.html', 'Blog');
-compileMarkdown('content/blog/courses.md', 'blog/courses.html', 'Courses');
-compileMarkdown('content/blog/retirement-accounts-intro.md', 'blog/retirement-accounts-intro.html', 'Retirement Accounts Introduction');
+// compileMarkdown('content/index.md', 'index.html', 'About Me')
+// compileMarkdown('content/projects.md', 'projects.html', 'Projects');
+// compileMarkdown('content/resume.md', 'resume.html', 'Resume');
+// compileMarkdown('content/blog.md', 'blog.html', 'Blog');
+// compileMarkdown('content/blog/courses.md', 'blog/courses.html', 'Courses');
+// compileMarkdown('content/blog/retirement-accounts-intro.md', 'blog/retirement-accounts-intro.html', 'Retirement Accounts Introduction');
+compileMarkdown('content/blog/required-minimum-distributions.md', 'blog/required-minimum-distributions.html', 'Required Minimum Distributions');

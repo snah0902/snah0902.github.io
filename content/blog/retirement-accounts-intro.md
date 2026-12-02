@@ -78,9 +78,7 @@ options:
 * Robinhood
   * <small>This is only here due to their [3% IRA
     match](https://robinhood.com/us/en/about/retirement/). The catch is that
-    it's
-    [Robinhood](https://www.reddit.com/r/stocks/comments/qiauqm/comment/hii89tn/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button).</small>
-
+    it's Robinhood.
 
 People seem to spend too much time on this decision. The bottom line is that it
 doesn't matter. There's hardly any differences between the providers other than
